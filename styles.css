@@ -117,6 +117,9 @@ input:focus-visible {
   justify-content: space-between;
 }
 .nav-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
   font-family: var(--font-display);
   font-size: 1.35rem;
   font-weight: 600;
@@ -124,6 +127,12 @@ input:focus-visible {
   color: var(--ivory);
 }
 .nav-mark span { color: var(--gold-leaf); }
+.crown-mark {
+  width: 22px;
+  height: 18px;
+  flex-shrink: 0;
+  color: var(--gold-leaf);
+}
 
 .nav-links {
   display: flex;
@@ -673,11 +682,18 @@ section { padding-block: var(--section-pad); }
   gap: 2.5rem;
 }
 .footer-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
   font-family: var(--font-display);
   font-size: 1.3rem;
   color: var(--ivory);
 }
 .footer-mark span { color: var(--gold-leaf); }
+.footer-mark .crown-mark {
+  width: 20px;
+  height: 16px;
+}
 .footer-col p, .footer-col a { color: var(--ivory-dim); font-size: 0.92rem; line-height: 1.7; }
 .footer-col dt {
   font-size: 0.62rem;
