@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thai Princess | Authentic Thai Cooking in Okemos, MI</title>
+<meta name="description" content="Thai Princess — authentic Thai cooking in Okemos, Michigan. Fresh ingredients, made-to-order classics, and a warm welcome. Order online or call for reservations.">
+
+<!-- Google Fonts: Fraunces (display) + Jost (body/labels) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============================== NAV ============================== -->
+<header class="site-nav" id="siteNav">
+  <div class="container">
+    <a href="#top" class="nav-mark">Thai<span> Princess</span></a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#story">Our Story</a>
+      <a href="#dishes">Signature Dishes</a>
+      <a href="#visit">Visit</a>
+    </nav>
+
+    <a class="nav-cta" href="http://thaiprincessmi.smiledining.com/" target="_blank" rel="noopener">Order Online</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navOverlay">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile full-screen overlay menu -->
+<div class="nav-overlay" id="navOverlay">
+  <ul>
+    <li><a href="#story">Our Story</a></li>
+    <li><a href="#dishes">Signature Dishes</a></li>
+    <li><a href="#visit">Visit</a></li>
+    <li><a href="http://thaiprincessmi.smiledining.com/" target="_blank" rel="noopener">Order Online</a></li>
+    <li><a href="tel:5173811558">Call to Reserve</a></li>
+  </ul>
+</div>
+
+<!-- ============================== HERO ============================== -->
+<section class="hero" id="top">
+  <div class="hero-photo">
+    <img src="images/web/hero-green-curry.jpg" alt="Green curry with Thai basil and chili, served at Thai Princess">
+  </div>
+  <div class="hero-scrim" aria-hidden="true"></div>
+
+  <svg class="hero-motif" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <path d="M -50 650 C 150 550, 250 750, 450 620 S 750 480, 950 600 S 1250 700, 1350 550"
+          style="stroke-dasharray:2000; stroke-dashoffset:2000; animation-delay:0.1s;"/>
+    <path d="M -50 200 C 200 100, 300 300, 550 180 S 850 40, 1100 180 S 1350 300, 1450 150"
+          style="stroke-dasharray:2000; stroke-dashoffset:2000; animation-delay:0.35s;"/>
+    <path d="M 600 -50 C 500 150, 700 250, 600 450 S 500 700, 600 850"
+          style="stroke-dasharray:1500; stroke-dashoffset:1500; animation-delay:0.6s; opacity:0.6;"/>
+    <path d="M 1000 700 C 1080 620, 1120 680, 1180 640" style="stroke-dasharray:400; stroke-dashoffset:400; animation-delay:1.05s; opacity:0.5;"/>
+  </svg>
+
+  <div class="hero-inner">
+    <p class="eyebrow hero-eyebrow">Okemos, Michigan</p>
+    <h1 class="hero-title">Thai Princess</h1>
+    <p class="hero-sub">Authentic Thai cooking, made to order from fresh ingredients — never stockpiled.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" href="http://thaiprincessmi.smiledining.com/" target="_blank" rel="noopener">Order Online</a>
+      <a class="btn btn-secondary" href="tel:5173811558">Call for Reservations</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll-cue" aria-hidden="true">
+    <span>Scroll</span>
+    <div class="line"></div>
+  </div>
+</section>
+
+<!-- ============================== OUR STORY ============================== -->
+<section class="story" id="story">
+  <div class="container">
+    <div class="story-copy reveal">
+      <p class="eyebrow">Our Story</p>
+      <h2 style="font-family:var(--font-display); font-size:clamp(2rem,4vw,2.8rem); font-weight:600; margin:0.6rem 0 1.5rem; color:var(--ivory);">
+        Made to order, <em style="font-style:italic; color:var(--gold-leaf-bright);">served like family.</em>
+      </h2>
+      <p>Every dish leaves our kitchen the same way it would leave a home kitchen in Bangkok — made to order, from ingredients bought fresh, not stockpiled.</p>
+      <p>Nothing sits and waits. <strong>The whole point is care you can taste</strong>: the technique, the heat, the timing, done dish by dish instead of in batches.</p>
+      <p>We built this place to feel like a welcome, not a transaction — fast, warm service, and a menu that stays close to the classics that make Thai food worth coming back for.</p>
+    </div>
+    <div class="story-visual reveal reveal-delay-2">
+      <div class="frame-motif"></div>
+      <img src="images/web/story-interior.jpg" alt="Thai Princess dining room, with a floral boat display and hanging greenery under the wood ceiling">
+    </div>
+  </div>
+</section>
+
+<!-- ============================== SIGNATURE DISHES ============================== -->
+<section class="dishes" id="dishes">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Signature Dishes</p>
+      <h2>A short list of the classics we're known for.</h2>
+      <p>This is a taste of the menu, not all of it. See everything — and order for pickup or delivery — through our online ordering partner.</p>
+    </div>
+
+    <div class="dish-grid">
+      <article class="dish-card dish-card--a reveal">
+        <img class="dish-photo" src="images/web/dish-pad-thai.jpg" alt="Pad Thai with rice noodles, egg, bean sprouts, and lime" loading="lazy">
+        <div class="dish-copy">
+          <span class="dish-tag">Wok &amp; Noodle</span>
+          <h3>Pad Thai</h3>
+          <p>Rice noodles, egg, bean sprouts, and scallion, tossed in a tamarind glaze with crushed peanut.</p>
+          <div class="spice" aria-label="Mild spice level">
+            <span class="chili active">🌶</span><span class="chili">🌶</span><span class="chili">🌶</span>
+            <span class="spice-label">Mild</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="dish-card dish-card--b reveal reveal-delay-1">
+        <img class="dish-photo" src="images/web/dish-panang-curry.jpg" alt="Panang curry with chicken and kaffir lime leaves" loading="lazy">
+        <div class="dish-copy">
+          <span class="dish-tag">Curry</span>
+          <h3>Panang Curry</h3>
+          <p>A rich, coconut-based curry simmered with kaffir lime and chili, finished with a touch of sweetness.</p>
+          <div class="spice" aria-label="Medium spice level">
+            <span class="chili active">🌶</span><span class="chili active">🌶</span><span class="chili">🌶</span>
+            <span class="spice-label">Medium</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="dish-card dish-card--c reveal reveal-delay-2">
+        <img class="dish-photo" src="images/web/dish-papaya-salad.jpg" alt="Som Tum papaya salad with tomato and sticky rice" loading="lazy">
+        <div class="dish-copy">
+          <span class="dish-tag">Salad</span>
+          <h3>Papaya Salad</h3>
+          <p>Shredded green papaya pounded with tomato, lime, and chili — bright, sharp, traditionally served with sticky rice.</p>
+          <div class="spice" aria-label="Hot spice level">
+            <span class="chili active">🌶</span><span class="chili active">🌶</span><span class="chili active">🌶</span>
+            <span class="spice-label">Hot</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="dish-card dish-card--d reveal reveal-delay-3">
+        <img class="dish-photo" src="images/web/dish-basil-pork.jpg" alt="Basil pork stir-fry with chili and jasmine rice" loading="lazy">
+        <div class="dish-copy">
+          <span class="dish-tag">Wok &amp; Rice</span>
+          <h3>Basil Pork</h3>
+          <p>Ground pork stir-fried hard and fast with holy basil, chili, and garlic, served over jasmine rice.</p>
+          <div class="spice" aria-label="Hot spice level">
+            <span class="chili active">🌶</span><span class="chili active">🌶</span><span class="chili active">🌶</span>
+            <span class="spice-label">Hot</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="dish-card dish-card--e reveal reveal-delay-4">
+        <img class="dish-photo" src="images/web/dish-mango-sticky-rice.jpg" alt="Mango sticky rice with coconut cream" loading="lazy">
+        <div class="dish-copy">
+          <span class="dish-tag">Dessert</span>
+          <h3>Mango Sticky Rice</h3>
+          <p>Sweet coconut sticky rice with fresh mango and a drizzle of coconut cream.</p>
+          <div class="spice" aria-label="No spice">
+            <span class="chili">🌶</span><span class="chili">🌶</span><span class="chili">🌶</span>
+            <span class="spice-label">No Spice</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="dish-card dish-card--f reveal reveal-delay-5">
+        <img class="dish-photo" src="images/web/dish-pineapple-fried-rice.jpg" alt="Pineapple fried rice with cashews served in a pineapple boat" loading="lazy">
+        <div class="dish-copy">
+          <span class="dish-tag">From the Kitchen</span>
+          <h3>Pineapple Fried Rice</h3>
+          <p>Jasmine rice wok-fried with pineapple, cashew, and egg, served in a carved pineapple boat.</p>
+          <div class="spice" aria-label="Mild spice level">
+            <span class="chili active">🌶</span><span class="chili">🌶</span><span class="chili">🌶</span>
+            <span class="spice-label">Mild</span>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="dishes-cta reveal">
+      <a class="btn btn-primary" href="http://thaiprincessmi.smiledining.com/" target="_blank" rel="noopener">View Full Menu &amp; Order</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== VISIT ============================== -->
+<section class="visit" id="visit">
+  <div class="container">
+    <div class="visit-details reveal">
+      <p class="eyebrow">Visit Us</p>
+      <h2 style="font-family:var(--font-display); font-size:clamp(2.1rem,4vw,3rem); font-weight:600; margin-top:0.6rem; color:var(--ivory);">Find your table.</h2>
+
+      <dl>
+        <dt>Address</dt>
+        <dd>1754 Central Park Dr<br>Okemos, MI 48864</dd>
+
+        <dt>Phone</dt>
+        <dd><a href="tel:5173811558">517-381-1558</a></dd>
+
+        <dt>Hours</dt>
+        <dd>
+          <div class="hours-row"><span>Mon – Fri</span><span>11:30 AM – 9:00 PM</span></div>
+          <div class="hours-row"><span>Saturday</span><span>12:00 PM – 9:00 PM</span></div>
+          <div class="hours-row"><span>Sunday</span><span>12:00 PM – 8:00 PM</span></div>
+        </dd>
+
+        <dt>Reservations</dt>
+        <dd>By phone only — we don't take reservations online.</dd>
+      </dl>
+
+      <div class="visit-ctas">
+        <a class="btn btn-primary" href="tel:5173811558">Call for Reservations</a>
+        <a class="btn btn-secondary" href="http://thaiprincessmi.smiledining.com/" target="_blank" rel="noopener">Order Online</a>
+      </div>
+    </div>
+
+    <div class="map-frame reveal reveal-delay-2">
+      <iframe
+        title="Map to Thai Princess, 1754 Central Park Dr, Okemos, MI 48864"
+        src="https://www.google.com/maps?q=Thai+Princess,+1754+Central+Park+Dr,+Okemos,+MI+48864&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FOOTER ============================== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <p class="footer-mark">Thai<span> Princess</span></p>
+      </div>
+
+      <div class="footer-col">
+        <dt>Address</dt>
+        <p>1754 Central Park Dr<br>Okemos, MI 48864</p>
+      </div>
+
+      <div class="footer-col">
+        <dt>Contact</dt>
+        <p><a href="tel:5173811558">517-381-1558</a></p>
+        <p><a href="http://thaiprincessmi.smiledining.com/" target="_blank" rel="noopener">Order Online</a></p>
+      </div>
+
+      <div class="footer-col">
+        <dt>Hours</dt>
+        <p>Mon–Fri 11:30 AM – 9:00 PM<br>Sat 12:00 PM – 9:00 PM<br>Sun 12:00 PM – 8:00 PM</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; <span id="year"></span> Thai Princess</span>
+      <span>Website by BN Tech</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
